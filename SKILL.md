@@ -7,6 +7,13 @@ description: Use when implementing or reviewing a refactor. Check ownership of b
 
 If the refactor moves, splits, or consolidates an existing responsibility, trace it across the old and new boundaries and verify its owner and callers.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 実装 | 既存の責務を移設・分割する |
+| レビュー | 責務を移設・分割する変更をレビューする |
+
 ## Core rule
 
 Align each moved responsibility with its settled owner. Keep one authoritative path for its behavior, state, and invariants, and connect consumers through the smallest interface justified by the new boundary.
